@@ -31,7 +31,11 @@ Ask me anything! You can reach me through my socials here:
 <!-- [![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?logo=fiverr&logoColor=fff)] -->
 <!-- [![Upwork](https://img.shields.io/badge/Upwork-6FDA44?logo=upwork&logoColor=fff)] -->
 
+### Activity
 
+![2,203 GitHub contributions across 211 active days from May 2020 to November 2026, shown as a day-by-day heatmap, plus event counts on other git hosts](./activity/activity.png)
+
+![Repository counts by primary language: TypeScript 30, Python 9, Other 6, JavaScript 4, PHP 4, Java 3, Shell 3, C++ 2](./activity/languages.png)
 
 ### Notable Projects
 
