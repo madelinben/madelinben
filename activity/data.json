@@ -1,0 +1,1097 @@
+{
+  "asOf": "2026-11-30",
+  "github": {
+    "host": "GitHub",
+    "from": "2020-05-02",
+    "to": "2026-11-30",
+    "unit": "contribution",
+    "unitNote": "A contribution is a commit, pull request, review, or issue. Private contributions are included as counts only. Days with no contributions are omitted.",
+    "totals": {
+      "contributions": 2203,
+      "activeDays": 211,
+      "commits": 444,
+      "pullRequests": 36,
+      "reviews": 2,
+      "issues": 0,
+      "privateContributions": 1687
+    },
+    "years": {
+      "2020": {
+        "contributions": 109,
+        "activeDays": 29,
+        "commits": 92,
+        "pullRequests": 9,
+        "reviews": 0,
+        "issues": 0,
+        "privateContributions": 0
+      },
+      "2021": {
+        "contributions": 165,
+        "activeDays": 34,
+        "commits": 104,
+        "pullRequests": 9,
+        "reviews": 0,
+        "issues": 0,
+        "privateContributions": 43
+      },
+      "2022": {
+        "contributions": 76,
+        "activeDays": 18,
+        "commits": 71,
+        "pullRequests": 1,
+        "reviews": 0,
+        "issues": 0,
+        "privateContributions": 1
+      },
+      "2023": {
+        "contributions": 20,
+        "activeDays": 6,
+        "commits": 16,
+        "pullRequests": 1,
+        "reviews": 0,
+        "issues": 0,
+        "privateContributions": 0
+      },
+      "2024": {
+        "contributions": 2,
+        "activeDays": 1,
+        "commits": 0,
+        "pullRequests": 0,
+        "reviews": 0,
+        "issues": 0,
+        "privateContributions": 2
+      },
+      "2025": {
+        "contributions": 139,
+        "activeDays": 15,
+        "commits": 106,
+        "pullRequests": 5,
+        "reviews": 0,
+        "issues": 0,
+        "privateContributions": 23
+      },
+      "2026": {
+        "contributions": 1692,
+        "activeDays": 108,
+        "commits": 55,
+        "pullRequests": 11,
+        "reviews": 2,
+        "issues": 0,
+        "privateContributions": 1618
+      }
+    },
+    "days": {
+      "2020-05-02": 1,
+      "2020-09-04": 2,
+      "2020-09-05": 3,
+      "2020-09-07": 3,
+      "2020-09-25": 2,
+      "2020-10-05": 1,
+      "2020-10-07": 3,
+      "2020-10-08": 8,
+      "2020-10-10": 4,
+      "2020-10-13": 3,
+      "2020-10-14": 6,
+      "2020-10-21": 1,
+      "2020-10-23": 1,
+      "2020-10-24": 10,
+      "2020-10-26": 1,
+      "2020-10-27": 5,
+      "2020-10-28": 4,
+      "2020-11-09": 7,
+      "2020-11-12": 5,
+      "2020-11-13": 8,
+      "2020-11-15": 1,
+      "2020-11-17": 1,
+      "2020-11-25": 4,
+      "2020-11-26": 4,
+      "2020-12-16": 1,
+      "2020-12-18": 2,
+      "2020-12-22": 10,
+      "2020-12-27": 7,
+      "2020-12-29": 1,
+      "2021-01-08": 1,
+      "2021-01-14": 2,
+      "2021-01-15": 4,
+      "2021-01-17": 1,
+      "2021-01-20": 11,
+      "2021-02-01": 2,
+      "2021-02-02": 2,
+      "2021-02-03": 15,
+      "2021-02-10": 4,
+      "2021-02-11": 2,
+      "2021-02-12": 1,
+      "2021-02-20": 4,
+      "2021-02-21": 2,
+      "2021-02-22": 2,
+      "2021-02-25": 1,
+      "2021-03-05": 7,
+      "2021-03-06": 2,
+      "2021-03-08": 10,
+      "2021-03-16": 4,
+      "2021-03-19": 3,
+      "2021-03-29": 3,
+      "2021-04-02": 4,
+      "2021-04-03": 2,
+      "2021-04-04": 5,
+      "2021-04-05": 5,
+      "2021-04-07": 1,
+      "2021-04-09": 17,
+      "2021-04-10": 3,
+      "2021-04-11": 5,
+      "2021-04-13": 8,
+      "2021-04-17": 1,
+      "2021-04-18": 10,
+      "2021-04-19": 17,
+      "2021-11-16": 4,
+      "2022-02-22": 10,
+      "2022-02-25": 19,
+      "2022-02-26": 6,
+      "2022-02-27": 1,
+      "2022-02-28": 1,
+      "2022-03-01": 5,
+      "2022-03-04": 5,
+      "2022-03-10": 1,
+      "2022-07-01": 1,
+      "2022-11-28": 1,
+      "2022-12-06": 1,
+      "2022-12-08": 12,
+      "2022-12-09": 3,
+      "2022-12-10": 1,
+      "2022-12-11": 4,
+      "2022-12-12": 3,
+      "2022-12-13": 1,
+      "2022-12-21": 1,
+      "2023-02-22": 2,
+      "2023-05-16": 3,
+      "2023-07-27": 1,
+      "2023-08-14": 10,
+      "2023-08-21": 2,
+      "2023-08-22": 2,
+      "2024-10-26": 2,
+      "2025-06-07": 19,
+      "2025-06-08": 6,
+      "2025-06-09": 2,
+      "2025-06-10": 2,
+      "2025-06-21": 1,
+      "2025-06-26": 1,
+      "2025-08-30": 3,
+      "2025-08-31": 26,
+      "2025-09-08": 13,
+      "2025-09-29": 1,
+      "2025-10-04": 17,
+      "2025-10-08": 11,
+      "2025-10-11": 11,
+      "2025-12-20": 16,
+      "2025-12-21": 10,
+      "2026-02-11": 2,
+      "2026-02-16": 8,
+      "2026-03-10": 3,
+      "2026-04-22": 4,
+      "2026-04-23": 9,
+      "2026-04-27": 1,
+      "2026-05-04": 1,
+      "2026-05-14": 1,
+      "2026-05-15": 4,
+      "2026-05-18": 9,
+      "2026-05-28": 1,
+      "2026-06-09": 2,
+      "2026-06-15": 1,
+      "2026-06-16": 2,
+      "2026-06-17": 13,
+      "2026-06-18": 22,
+      "2026-06-19": 20,
+      "2026-06-24": 28,
+      "2026-06-25": 17,
+      "2026-06-26": 15,
+      "2026-06-29": 23,
+      "2026-07-02": 15,
+      "2026-07-06": 22,
+      "2026-07-07": 12,
+      "2026-07-08": 3,
+      "2026-07-09": 3,
+      "2026-07-10": 10,
+      "2026-07-17": 16,
+      "2026-07-22": 11,
+      "2026-07-23": 1,
+      "2026-07-24": 6,
+      "2026-08-03": 21,
+      "2026-08-06": 1,
+      "2026-08-07": 8,
+      "2026-08-10": 13,
+      "2026-08-13": 12,
+      "2026-08-14": 7,
+      "2026-08-15": 4,
+      "2026-08-21": 49,
+      "2026-08-25": 52,
+      "2026-08-26": 7,
+      "2026-08-27": 17,
+      "2026-08-31": 21,
+      "2026-09-01": 37,
+      "2026-09-02": 12,
+      "2026-09-03": 2,
+      "2026-09-04": 3,
+      "2026-09-07": 3,
+      "2026-09-08": 8,
+      "2026-09-09": 1,
+      "2026-09-10": 29,
+      "2026-09-11": 6,
+      "2026-09-13": 7,
+      "2026-09-14": 4,
+      "2026-09-15": 26,
+      "2026-09-16": 41,
+      "2026-09-17": 16,
+      "2026-09-18": 18,
+      "2026-09-21": 25,
+      "2026-09-22": 8,
+      "2026-09-23": 11,
+      "2026-09-24": 2,
+      "2026-09-25": 11,
+      "2026-09-27": 3,
+      "2026-09-28": 62,
+      "2026-09-30": 6,
+      "2026-10-01": 18,
+      "2026-10-02": 24,
+      "2026-10-05": 5,
+      "2026-10-06": 23,
+      "2026-10-07": 7,
+      "2026-10-08": 8,
+      "2026-10-09": 12,
+      "2026-10-12": 4,
+      "2026-10-13": 6,
+      "2026-10-14": 30,
+      "2026-10-15": 6,
+      "2026-10-16": 4,
+      "2026-10-17": 12,
+      "2026-10-18": 3,
+      "2026-10-19": 22,
+      "2026-10-20": 13,
+      "2026-10-21": 7,
+      "2026-10-22": 5,
+      "2026-10-23": 21,
+      "2026-10-27": 62,
+      "2026-10-28": 33,
+      "2026-10-29": 25,
+      "2026-10-30": 6,
+      "2026-10-31": 40,
+      "2026-11-01": 15,
+      "2026-11-02": 56,
+      "2026-11-03": 13,
+      "2026-11-04": 20,
+      "2026-11-11": 24,
+      "2026-11-12": 10,
+      "2026-11-13": 37,
+      "2026-11-16": 47,
+      "2026-11-17": 12,
+      "2026-11-18": 17,
+      "2026-11-19": 92,
+      "2026-11-20": 56,
+      "2026-11-22": 1,
+      "2026-11-24": 11,
+      "2026-11-26": 1,
+      "2026-11-28": 14,
+      "2026-11-29": 31,
+      "2026-11-30": 1
+    }
+  },
+  "gitlab": {
+    "host": "GitLab",
+    "from": "2023-11-13",
+    "to": "2026-11-30",
+    "eventNote": "An event is a push, review, comment, or merge. Days with no events are omitted.",
+    "commitNote": "Commits in pushes count commits inside a push. A commit pushed more than once is counted again.",
+    "totals": {
+      "events": 3197,
+      "commitsInPushes": 6822,
+      "activeDays": 186
+    },
+    "years": {
+      "2023": {
+        "events": 0,
+        "commitsInPushes": 0,
+        "activeDays": 0
+      },
+      "2024": {
+        "events": 699,
+        "commitsInPushes": 1407,
+        "activeDays": 60
+      },
+      "2025": {
+        "events": 299,
+        "commitsInPushes": 688,
+        "activeDays": 13
+      },
+      "2026": {
+        "events": 2199,
+        "commitsInPushes": 4727,
+        "activeDays": 113
+      }
+    },
+    "days": {
+      "2024-08-15": {
+        "events": 15,
+        "commitsInPushes": 8
+      },
+      "2024-09-09": {
+        "events": 8,
+        "commitsInPushes": 34
+      },
+      "2024-09-10": {
+        "events": 6,
+        "commitsInPushes": 7
+      },
+      "2024-09-11": {
+        "events": 9,
+        "commitsInPushes": 5
+      },
+      "2024-09-12": {
+        "events": 5,
+        "commitsInPushes": 0
+      },
+      "2024-09-19": {
+        "events": 4,
+        "commitsInPushes": 7
+      },
+      "2024-09-20": {
+        "events": 33,
+        "commitsInPushes": 74
+      },
+      "2024-09-23": {
+        "events": 8,
+        "commitsInPushes": 3
+      },
+      "2024-09-24": {
+        "events": 4,
+        "commitsInPushes": 4
+      },
+      "2024-09-25": {
+        "events": 1,
+        "commitsInPushes": 6
+      },
+      "2024-09-26": {
+        "events": 5,
+        "commitsInPushes": 16
+      },
+      "2024-09-30": {
+        "events": 12,
+        "commitsInPushes": 0
+      },
+      "2024-10-01": {
+        "events": 6,
+        "commitsInPushes": 37
+      },
+      "2024-10-02": {
+        "events": 24,
+        "commitsInPushes": 26
+      },
+      "2024-10-03": {
+        "events": 13,
+        "commitsInPushes": 32
+      },
+      "2024-10-04": {
+        "events": 17,
+        "commitsInPushes": 33
+      },
+      "2024-10-07": {
+        "events": 1,
+        "commitsInPushes": 2
+      },
+      "2024-10-11": {
+        "events": 1,
+        "commitsInPushes": 13
+      },
+      "2024-10-14": {
+        "events": 20,
+        "commitsInPushes": 137
+      },
+      "2024-10-15": {
+        "events": 19,
+        "commitsInPushes": 28
+      },
+      "2024-10-16": {
+        "events": 3,
+        "commitsInPushes": 4
+      },
+      "2024-10-17": {
+        "events": 9,
+        "commitsInPushes": 37
+      },
+      "2024-10-18": {
+        "events": 2,
+        "commitsInPushes": 1
+      },
+      "2024-10-22": {
+        "events": 2,
+        "commitsInPushes": 1
+      },
+      "2024-10-24": {
+        "events": 1,
+        "commitsInPushes": 20
+      },
+      "2024-10-25": {
+        "events": 5,
+        "commitsInPushes": 27
+      },
+      "2024-10-28": {
+        "events": 3,
+        "commitsInPushes": 41
+      },
+      "2024-10-29": {
+        "events": 31,
+        "commitsInPushes": 118
+      },
+      "2024-10-30": {
+        "events": 7,
+        "commitsInPushes": 5
+      },
+      "2024-10-31": {
+        "events": 15,
+        "commitsInPushes": 9
+      },
+      "2024-11-01": {
+        "events": 6,
+        "commitsInPushes": 7
+      },
+      "2024-11-04": {
+        "events": 2,
+        "commitsInPushes": 6
+      },
+      "2024-11-05": {
+        "events": 4,
+        "commitsInPushes": 6
+      },
+      "2024-11-06": {
+        "events": 5,
+        "commitsInPushes": 7
+      },
+      "2024-11-07": {
+        "events": 7,
+        "commitsInPushes": 21
+      },
+      "2024-11-08": {
+        "events": 20,
+        "commitsInPushes": 9
+      },
+      "2024-11-11": {
+        "events": 12,
+        "commitsInPushes": 9
+      },
+      "2024-11-12": {
+        "events": 18,
+        "commitsInPushes": 12
+      },
+      "2024-11-13": {
+        "events": 23,
+        "commitsInPushes": 33
+      },
+      "2024-11-14": {
+        "events": 8,
+        "commitsInPushes": 19
+      },
+      "2024-11-15": {
+        "events": 13,
+        "commitsInPushes": 39
+      },
+      "2024-11-18": {
+        "events": 12,
+        "commitsInPushes": 86
+      },
+      "2024-11-20": {
+        "events": 6,
+        "commitsInPushes": 9
+      },
+      "2024-11-21": {
+        "events": 9,
+        "commitsInPushes": 41
+      },
+      "2024-11-26": {
+        "events": 3,
+        "commitsInPushes": 31
+      },
+      "2024-11-27": {
+        "events": 31,
+        "commitsInPushes": 36
+      },
+      "2024-11-28": {
+        "events": 16,
+        "commitsInPushes": 29
+      },
+      "2024-12-02": {
+        "events": 6,
+        "commitsInPushes": 5
+      },
+      "2024-12-03": {
+        "events": 1,
+        "commitsInPushes": 26
+      },
+      "2024-12-05": {
+        "events": 3,
+        "commitsInPushes": 17
+      },
+      "2024-12-06": {
+        "events": 7,
+        "commitsInPushes": 12
+      },
+      "2024-12-09": {
+        "events": 4,
+        "commitsInPushes": 17
+      },
+      "2024-12-10": {
+        "events": 78,
+        "commitsInPushes": 27
+      },
+      "2024-12-11": {
+        "events": 9,
+        "commitsInPushes": 34
+      },
+      "2024-12-12": {
+        "events": 3,
+        "commitsInPushes": 16
+      },
+      "2024-12-13": {
+        "events": 12,
+        "commitsInPushes": 11
+      },
+      "2024-12-16": {
+        "events": 31,
+        "commitsInPushes": 22
+      },
+      "2024-12-17": {
+        "events": 7,
+        "commitsInPushes": 14
+      },
+      "2024-12-18": {
+        "events": 22,
+        "commitsInPushes": 29
+      },
+      "2024-12-19": {
+        "events": 32,
+        "commitsInPushes": 42
+      },
+      "2025-12-05": {
+        "events": 2,
+        "commitsInPushes": 1
+      },
+      "2025-12-08": {
+        "events": 17,
+        "commitsInPushes": 10
+      },
+      "2025-12-09": {
+        "events": 18,
+        "commitsInPushes": 128
+      },
+      "2025-12-10": {
+        "events": 4,
+        "commitsInPushes": 7
+      },
+      "2025-12-11": {
+        "events": 30,
+        "commitsInPushes": 201
+      },
+      "2025-12-12": {
+        "events": 26,
+        "commitsInPushes": 56
+      },
+      "2025-12-15": {
+        "events": 52,
+        "commitsInPushes": 58
+      },
+      "2025-12-16": {
+        "events": 36,
+        "commitsInPushes": 6
+      },
+      "2025-12-17": {
+        "events": 17,
+        "commitsInPushes": 25
+      },
+      "2025-12-18": {
+        "events": 17,
+        "commitsInPushes": 22
+      },
+      "2025-12-19": {
+        "events": 32,
+        "commitsInPushes": 108
+      },
+      "2025-12-22": {
+        "events": 3,
+        "commitsInPushes": 37
+      },
+      "2025-12-23": {
+        "events": 45,
+        "commitsInPushes": 29
+      },
+      "2026-04-29": {
+        "events": 12,
+        "commitsInPushes": 35
+      },
+      "2026-04-30": {
+        "events": 6,
+        "commitsInPushes": 6
+      },
+      "2026-05-01": {
+        "events": 9,
+        "commitsInPushes": 45
+      },
+      "2026-05-05": {
+        "events": 8,
+        "commitsInPushes": 7
+      },
+      "2026-05-06": {
+        "events": 15,
+        "commitsInPushes": 92
+      },
+      "2026-05-07": {
+        "events": 10,
+        "commitsInPushes": 8
+      },
+      "2026-05-08": {
+        "events": 39,
+        "commitsInPushes": 232
+      },
+      "2026-05-11": {
+        "events": 5,
+        "commitsInPushes": 15
+      },
+      "2026-05-12": {
+        "events": 21,
+        "commitsInPushes": 20
+      },
+      "2026-05-13": {
+        "events": 17,
+        "commitsInPushes": 25
+      },
+      "2026-05-14": {
+        "events": 8,
+        "commitsInPushes": 218
+      },
+      "2026-05-15": {
+        "events": 21,
+        "commitsInPushes": 78
+      },
+      "2026-05-18": {
+        "events": 15,
+        "commitsInPushes": 22
+      },
+      "2026-05-19": {
+        "events": 26,
+        "commitsInPushes": 47
+      },
+      "2026-05-20": {
+        "events": 24,
+        "commitsInPushes": 27
+      },
+      "2026-05-21": {
+        "events": 7,
+        "commitsInPushes": 17
+      },
+      "2026-05-22": {
+        "events": 18,
+        "commitsInPushes": 43
+      },
+      "2026-05-26": {
+        "events": 13,
+        "commitsInPushes": 17
+      },
+      "2026-05-27": {
+        "events": 39,
+        "commitsInPushes": 86
+      },
+      "2026-05-28": {
+        "events": 8,
+        "commitsInPushes": 31
+      },
+      "2026-05-29": {
+        "events": 19,
+        "commitsInPushes": 34
+      },
+      "2026-06-01": {
+        "events": 7,
+        "commitsInPushes": 9
+      },
+      "2026-06-02": {
+        "events": 11,
+        "commitsInPushes": 13
+      },
+      "2026-06-03": {
+        "events": 9,
+        "commitsInPushes": 8
+      },
+      "2026-06-04": {
+        "events": 6,
+        "commitsInPushes": 44
+      },
+      "2026-06-05": {
+        "events": 19,
+        "commitsInPushes": 75
+      },
+      "2026-06-08": {
+        "events": 10,
+        "commitsInPushes": 87
+      },
+      "2026-06-09": {
+        "events": 5,
+        "commitsInPushes": 6
+      },
+      "2026-06-10": {
+        "events": 18,
+        "commitsInPushes": 12
+      },
+      "2026-06-11": {
+        "events": 5,
+        "commitsInPushes": 4
+      },
+      "2026-06-12": {
+        "events": 27,
+        "commitsInPushes": 50
+      },
+      "2026-06-15": {
+        "events": 20,
+        "commitsInPushes": 16
+      },
+      "2026-06-16": {
+        "events": 8,
+        "commitsInPushes": 30
+      },
+      "2026-06-17": {
+        "events": 7,
+        "commitsInPushes": 5
+      },
+      "2026-06-18": {
+        "events": 2,
+        "commitsInPushes": 1
+      },
+      "2026-06-19": {
+        "events": 15,
+        "commitsInPushes": 14
+      },
+      "2026-06-22": {
+        "events": 11,
+        "commitsInPushes": 5
+      },
+      "2026-06-23": {
+        "events": 4,
+        "commitsInPushes": 4
+      },
+      "2026-06-24": {
+        "events": 13,
+        "commitsInPushes": 11
+      },
+      "2026-06-30": {
+        "events": 9,
+        "commitsInPushes": 6
+      },
+      "2026-07-01": {
+        "events": 15,
+        "commitsInPushes": 12
+      },
+      "2026-07-02": {
+        "events": 13,
+        "commitsInPushes": 6
+      },
+      "2026-07-06": {
+        "events": 12,
+        "commitsInPushes": 23
+      },
+      "2026-07-07": {
+        "events": 7,
+        "commitsInPushes": 5
+      },
+      "2026-07-09": {
+        "events": 32,
+        "commitsInPushes": 66
+      },
+      "2026-07-10": {
+        "events": 15,
+        "commitsInPushes": 9
+      },
+      "2026-07-13": {
+        "events": 9,
+        "commitsInPushes": 9
+      },
+      "2026-07-14": {
+        "events": 24,
+        "commitsInPushes": 26
+      },
+      "2026-07-15": {
+        "events": 19,
+        "commitsInPushes": 25
+      },
+      "2026-07-16": {
+        "events": 20,
+        "commitsInPushes": 76
+      },
+      "2026-07-17": {
+        "events": 23,
+        "commitsInPushes": 32
+      },
+      "2026-07-21": {
+        "events": 8,
+        "commitsInPushes": 2
+      },
+      "2026-07-22": {
+        "events": 1,
+        "commitsInPushes": 123
+      },
+      "2026-07-23": {
+        "events": 16,
+        "commitsInPushes": 14
+      },
+      "2026-07-24": {
+        "events": 14,
+        "commitsInPushes": 5
+      },
+      "2026-07-27": {
+        "events": 7,
+        "commitsInPushes": 7
+      },
+      "2026-07-29": {
+        "events": 31,
+        "commitsInPushes": 0
+      },
+      "2026-07-30": {
+        "events": 12,
+        "commitsInPushes": 9
+      },
+      "2026-07-31": {
+        "events": 17,
+        "commitsInPushes": 91
+      },
+      "2026-08-11": {
+        "events": 24,
+        "commitsInPushes": 0
+      },
+      "2026-08-12": {
+        "events": 3,
+        "commitsInPushes": 2
+      },
+      "2026-08-13": {
+        "events": 5,
+        "commitsInPushes": 3
+      },
+      "2026-08-17": {
+        "events": 6,
+        "commitsInPushes": 4
+      },
+      "2026-08-24": {
+        "events": 14,
+        "commitsInPushes": 8
+      },
+      "2026-08-26": {
+        "events": 2,
+        "commitsInPushes": 1
+      },
+      "2026-09-01": {
+        "events": 8,
+        "commitsInPushes": 6
+      },
+      "2026-09-02": {
+        "events": 2,
+        "commitsInPushes": 2
+      },
+      "2026-09-03": {
+        "events": 3,
+        "commitsInPushes": 3
+      },
+      "2026-09-07": {
+        "events": 2,
+        "commitsInPushes": 1
+      },
+      "2026-09-15": {
+        "events": 17,
+        "commitsInPushes": 15
+      },
+      "2026-09-21": {
+        "events": 10,
+        "commitsInPushes": 4
+      },
+      "2026-09-22": {
+        "events": 6,
+        "commitsInPushes": 3
+      },
+      "2026-09-24": {
+        "events": 6,
+        "commitsInPushes": 3
+      },
+      "2026-09-28": {
+        "events": 6,
+        "commitsInPushes": 4
+      },
+      "2026-09-29": {
+        "events": 15,
+        "commitsInPushes": 12
+      },
+      "2026-09-30": {
+        "events": 14,
+        "commitsInPushes": 11
+      },
+      "2026-10-02": {
+        "events": 2,
+        "commitsInPushes": 2
+      },
+      "2026-10-05": {
+        "events": 8,
+        "commitsInPushes": 6
+      },
+      "2026-10-07": {
+        "events": 35,
+        "commitsInPushes": 40
+      },
+      "2026-10-08": {
+        "events": 7,
+        "commitsInPushes": 8
+      },
+      "2026-10-09": {
+        "events": 32,
+        "commitsInPushes": 61
+      },
+      "2026-10-12": {
+        "events": 47,
+        "commitsInPushes": 38
+      },
+      "2026-10-13": {
+        "events": 4,
+        "commitsInPushes": 3
+      },
+      "2026-10-14": {
+        "events": 7,
+        "commitsInPushes": 20
+      },
+      "2026-10-15": {
+        "events": 19,
+        "commitsInPushes": 114
+      },
+      "2026-10-16": {
+        "events": 105,
+        "commitsInPushes": 325
+      },
+      "2026-10-17": {
+        "events": 1,
+        "commitsInPushes": 1
+      },
+      "2026-10-19": {
+        "events": 15,
+        "commitsInPushes": 52
+      },
+      "2026-10-20": {
+        "events": 14,
+        "commitsInPushes": 59
+      },
+      "2026-10-21": {
+        "events": 162,
+        "commitsInPushes": 757
+      },
+      "2026-10-22": {
+        "events": 34,
+        "commitsInPushes": 29
+      },
+      "2026-10-23": {
+        "events": 7,
+        "commitsInPushes": 10
+      },
+      "2026-10-27": {
+        "events": 53,
+        "commitsInPushes": 101
+      },
+      "2026-10-28": {
+        "events": 3,
+        "commitsInPushes": 3
+      },
+      "2026-10-29": {
+        "events": 8,
+        "commitsInPushes": 5
+      },
+      "2026-10-30": {
+        "events": 74,
+        "commitsInPushes": 67
+      },
+      "2026-10-31": {
+        "events": 2,
+        "commitsInPushes": 1
+      },
+      "2026-11-02": {
+        "events": 40,
+        "commitsInPushes": 30
+      },
+      "2026-11-03": {
+        "events": 3,
+        "commitsInPushes": 2
+      },
+      "2026-11-04": {
+        "events": 17,
+        "commitsInPushes": 13
+      },
+      "2026-11-11": {
+        "events": 23,
+        "commitsInPushes": 21
+      },
+      "2026-11-12": {
+        "events": 14,
+        "commitsInPushes": 8
+      },
+      "2026-11-13": {
+        "events": 17,
+        "commitsInPushes": 11
+      },
+      "2026-11-16": {
+        "events": 6,
+        "commitsInPushes": 18
+      },
+      "2026-11-18": {
+        "events": 21,
+        "commitsInPushes": 15
+      },
+      "2026-11-19": {
+        "events": 12,
+        "commitsInPushes": 8
+      },
+      "2026-11-20": {
+        "events": 31,
+        "commitsInPushes": 49
+      },
+      "2026-11-23": {
+        "events": 69,
+        "commitsInPushes": 200
+      },
+      "2026-11-24": {
+        "events": 36,
+        "commitsInPushes": 31
+      },
+      "2026-11-25": {
+        "events": 30,
+        "commitsInPushes": 72
+      },
+      "2026-11-26": {
+        "events": 66,
+        "commitsInPushes": 88
+      },
+      "2026-11-27": {
+        "events": 141,
+        "commitsInPushes": 185
+      },
+      "2026-11-30": {
+        "events": 50,
+        "commitsInPushes": 147
+      }
+    }
+  },
+  "languages": {
+    "source": "GitHub repositories, primary language",
+    "repositoryCount": 69,
+    "unset": 8,
+    "counts": {
+      "TypeScript": 30,
+      "Python": 9,
+      "JavaScript": 4,
+      "PHP": 4,
+      "Java": 3,
+      "Shell": 3,
+      "C++": 2,
+      "CSS": 1,
+      "HTML": 1,
+      "Kotlin": 1,
+      "Rust": 1,
+      "Svelte": 1,
+      "Swift": 1
+    }
+  }
+}
