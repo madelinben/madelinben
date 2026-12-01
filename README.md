@@ -33,7 +33,7 @@ Ask me anything! You can reach me through my socials here:
 
 ### Activity
 
-![2,203 GitHub contributions across 211 active days from May 2020 to November 2026, shown as a day-by-day heatmap, plus event counts on other git hosts](./activity/activity.png)
+![GitHub: 2,203 contributions on 211 days from May 2020 to November 2026. GitLab: 3,197 events and 6,822 commits inside pushes on 186 days from November 2023 to November 2026.](./activity/activity.png)
 
 ![Repository counts by primary language: TypeScript 30, Python 9, Other 6, JavaScript 4, PHP 4, Java 3, Shell 3, C++ 2](./activity/languages.png)
 
